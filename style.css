@@ -41,3 +41,74 @@ nav a:hover { color: #00F5A0; }
 
 #join { text-align: center; }
 footer { text-align: center; padding: 30px; background: #000; color: #aaa; }
+
+
+
+/* HERO WITH CRAZZY LOGO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+  background: radial-gradient(circle at 80% 20%, #00f5d4 0%, transparent 50%);
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-logo {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00f5d4, #9b5de5, #f15bb5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 60px #00f5d4, 0 0 100px #9b5de5;
+  animation: pulse 2s infinite;
+}
+
+.logo-circle span {
+  font-size: 80px;
+  font-weight: 900;
+  color: #000;
+}
+
+.logo-text {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+@keyframes pulse {
+ 0% { transform: scale(1); }
+ 50% { transform: scale(1.05); }
+ 100% { transform: scale(1); }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .logo-circle {
+    width: 250px;
+    height: 250px;
+  }
+}
